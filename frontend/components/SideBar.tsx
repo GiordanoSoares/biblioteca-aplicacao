@@ -14,7 +14,7 @@ import {
 
 const navLinks = [
   { href: "/dashboard", label: "Dashboard" },
-  { href: "/convidados", label: "Livros" },
+  { href: "/livros", label: "Livros" },
   { href: "/recepcao", label: "Reservas" }
 ];
 
