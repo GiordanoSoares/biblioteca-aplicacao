@@ -71,7 +71,7 @@ export default function CategoriesPage() {
       toast.success("Categoria excluída com sucesso!");
     } catch (error) {
       console.log("Erro ao excluir categoria:", error);
-      toast.error("Erro ao excluir categoria.");
+      toast.error("Categorias com livros vinculados não podem ser excluídas.");
     }
   }
 

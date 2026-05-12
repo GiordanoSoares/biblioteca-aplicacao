@@ -22,6 +22,8 @@ export default function CreateCategoryPage() {
   const [name, setName] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
+  // ---------- Por enquanto é possível criar categorias com o mesmo nome ----------
+
   async function handleCreateCategory() {
     if (!name.trim()) {
       toast.error("Informe o nome da categoria.");
