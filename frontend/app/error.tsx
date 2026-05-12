@@ -1,11 +1,18 @@
 "use client";
 
-export default function error() {
+export default function Error({
+  error,
+  reset,
+}: {
+  error: Error;
+  reset: () => void;
+}) {
 
-  return(
+  return (
     <div>
-      Erro
+      <h2>Algo deu errado!</h2>
+      <button onClick={() => reset()}>Tentar novamente.</button>
     </div>
   )
-  
+
 }

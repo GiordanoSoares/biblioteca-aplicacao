@@ -13,7 +13,6 @@ export default function LivrosPage() {
     async function loadBooks() {
       try {
         const response = await api.get("/books");
-
         setBooks(response.data);
       } catch (error) {
         console.log("Erro ao buscar livros:", error);

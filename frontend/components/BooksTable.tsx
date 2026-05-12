@@ -20,7 +20,7 @@ export default function BooksTable({ books }: BooksTableProps) {
   return (
     <div className="w-full overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
       <div className="overflow-x-auto">
-        <Table className="min-w-[750px]">
+        <Table className="min-w-187.5">
 
           <TableHeader>
             <TableRow>

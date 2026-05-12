@@ -1,7 +1,4 @@
-export type Category = {
-  id: string;
-  name: string;
-}
+import { Category } from "./category";
 
 export type Book = {
   id: string;

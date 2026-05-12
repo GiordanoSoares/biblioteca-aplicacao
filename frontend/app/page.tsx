@@ -36,7 +36,13 @@ export default function LoginPage() {
       Cookies.set("userName", response.data.user.name);
 
       toast.success("Login realizado com sucesso!");
-      router.push("/dashboard");
+      const role = response.data.user.role;
+
+      if (role === "admin") {
+        router.push("/dashboard");
+      } else {
+        router.push("/livros");
+      }
 
     } catch {
 
