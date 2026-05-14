@@ -24,6 +24,34 @@ O projeto possui front-end em Next.js e back-end em Node.js/Express, com banco d
 
 ---
 
+## 🖥️ Principais Telas
+
+### Dashboard
+Visão geral da biblioteca com totais e gráfico de reservas.
+
+![Dashboard](./docs/screenshots/dashboard.png)
+
+---
+
+### Lista de Livros
+Tabela com todos os livros cadastrados, com opção de visualizar detalhes.
+
+![Livros](./docs/screenshots/livros.png)
+
+---
+
+### Reservas
+Cards com status das reservas, busca por filtros e geração de PDF.
+
+![Reservas](./docs/screenshots/reservas.png)
+
+---
+
+### Categorias
+Gerenciamento de categorias com criação, edição e exclusão.
+
+![Categorias](./docs/screenshots/categorias.png)
+
 ## Tecnologias utilizadas
 
 ### Front-end
